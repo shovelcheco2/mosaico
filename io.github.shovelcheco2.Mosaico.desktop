@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Mosaico
+GenericName=Slideshow em mosaico
+Comment=Várias fotos e vídeos na tela ao mesmo tempo, encaixados sem cortes
+Exec=mosaico %f
+Icon=io.github.shovelcheco2.Mosaico
+Terminal=false
+Categories=AudioVideo;Video;Player;
+Keywords=slideshow;apresentacao;fotos;videos;mosaico;galeria;
+MimeType=inode/directory;
+StartupNotify=true
+StartupWMClass=mosaico.py
