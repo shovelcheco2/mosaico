@@ -47,7 +47,7 @@ cd mosaico
 ./instalar.sh
 ```
 
-Sem instalar: `python3 mosaico.py [pasta]`
+Sem instalar: `/usr/bin/python3 mosaico.py [pasta]` (o Python do sistema; o de um conda ou venv não tem o GTK)
 
 Desinstalar: `./instalar.sh --remover`, ou
 `curl -fsSL https://raw.githubusercontent.com/shovelcheco2/mosaico/main/instalar.sh | bash -s -- --remover`.
