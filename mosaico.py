@@ -451,6 +451,9 @@ class Tile(Gtk.Overlay):
             self._update_info()
         if self.player.audio_tile is self:
             self.player.audio_tile = None
+        if self.player.preferred_tile is self:
+            self.player.preferred_tile = None
+            self.set_focused(False)
         if self.stream is not None:
             try:
                 self.stream.set_playing(False)
@@ -810,8 +813,7 @@ class Player:
             elif self.audio_tile in candidates:
                 chosen = self.audio_tile
             else:
-                focused = [t for t in candidates if t.focused]
-                chosen = focused[0] if focused else candidates[0]
+                chosen = candidates[0]
         self.audio_tile = chosen
         for tile in self.tiles:
             tile.set_audio_active(tile is chosen)
